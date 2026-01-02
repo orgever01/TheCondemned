@@ -1,0 +1,13 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+*.sln
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+
+*.log
